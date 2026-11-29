@@ -1,13 +1,46 @@
 {
-  "lastUpdated": "2026-11-28T14:59:16.185Z",
-  "totalActivities": 87,
+  "lastUpdated": "2026-11-29T14:59:36.651Z",
+  "totalActivities": 88,
   "yearToDate": 2026,
   "dataRange": {
     "startDate": "2026-01-01",
-    "endDate": "2026-11-28",
-    "totalDays": 331
+    "endDate": "2026-11-29",
+    "totalDays": 332
   },
   "activities": [
+    {
+      "id": 21158458173,
+      "date": "2026-11-28",
+      "distance": 5002,
+      "distanceMiles": "3.11",
+      "distanceKm": "5.00",
+      "movingTime": 1465,
+      "elapsedTime": 1465,
+      "totalElevationGain": 0,
+      "averageSpeed": 3.414,
+      "maxSpeed": 4.6,
+      "averagePaceMinMile": "7:51",
+      "averagePaceMinKm": "4:52",
+      "averageHeartrate": 165.3,
+      "maxHeartrate": 175,
+      "sufferScore": 82,
+      "kudosCount": 0,
+      "startLatLng": [],
+      "endLatLng": [],
+      "city": null,
+      "state": null,
+      "country": null,
+      "gear": null,
+      "pacePerMile": 471.0610932475884,
+      "elevationPerMile": 0,
+      "speedMph": 7.642320819112628,
+      "weekday": "Saturday",
+      "month": "November",
+      "year": 2026,
+      "quarterYear": 4,
+      "isWeekend": true,
+      "season": "Fall"
+    },
     {
       "id": 21105030508,
       "date": "2026-11-24",
@@ -3277,31 +3310,31 @@
     }
   ],
   "summary": {
-    "totalDistance": "574.09",
-    "totalTimeHours": "58.0",
+    "totalDistance": "579.09",
+    "totalTimeHours": "58.4",
     "totalElevationGain": "1965",
-    "averageDistance": "6.60",
+    "averageDistance": "6.58",
     "averagePace": "6:03",
     "dateRange": {
       "start": "2026-01-05",
-      "end": "2026-11-24"
+      "end": "2026-11-28"
     },
     "activitiesPerWeek": "1.9",
     "yearToDateStats": {
-      "totalDays": 331,
-      "activeDays": 87,
-      "averageDistancePerRun": "6.60",
-      "totalRuns": 87,
+      "totalDays": 332,
+      "activeDays": 88,
+      "averageDistancePerRun": "6.58",
+      "totalRuns": 88,
       "longestRun": "20.02"
     }
   },
   "analytics": {
     "totalStats": {
-      "totalRuns": 87,
-      "totalDistance": "356.75",
-      "totalTimeHours": "58.0",
+      "totalRuns": 88,
+      "totalDistance": "359.86",
+      "totalTimeHours": "58.4",
       "totalElevationFeet": "6448",
-      "averageDistance": "4.10",
+      "averageDistance": "4.09",
       "averageTimeMinutes": "40",
       "longestRun": "12.44",
       "shortestRun": "0.06"
@@ -3310,14 +3343,14 @@
       "distanceTrend": "declining",
       "paceTrend": "declining",
       "recentAvgDistance": "3.04",
-      "recentAvgPace": "9:19",
+      "recentAvgPace": "9:17",
       "consistency": "High"
     },
     "performance": {
       "bestPace": "7:19",
       "worstPace": "13:14",
-      "paceVariability": "96 sec",
-      "distanceVariability": "2.16 mi",
+      "paceVariability": "97 sec",
+      "distanceVariability": "2.15 mi",
       "personalRecords": {
         "longestRun": {
           "distance": "12.44",
@@ -3334,12 +3367,12 @@
       "favoriteDay": "Tuesday",
       "favoriteTime": "Privacy Protected",
       "weekendVsWeekday": {
-        "weekend": 13,
+        "weekend": 14,
         "weekday": 74
       },
       "seasonalBreakdown": {
         "Fall": {
-          "count": 26,
+          "count": 27,
           "avgDistance": "3.12"
         },
         "Summer": {
@@ -3359,9 +3392,9 @@
     "summaries": {
       "monthly": {
         "2026-November": {
-          "runs": 14,
-          "distance": "42.57",
-          "time": "6.7"
+          "runs": 15,
+          "distance": "45.68",
+          "time": "7.1"
         },
         "2026-October": {
           "runs": 4,
@@ -3412,9 +3445,9 @@
       "weekly": [
         {
           "week": "2026-11-22",
-          "runs": 3,
-          "distance": "7.69",
-          "time": "1.1"
+          "runs": 4,
+          "distance": "10.80",
+          "time": "1.5"
         },
         {
           "week": "2026-11-15",
@@ -3485,5 +3518,5 @@
       ]
     }
   },
-  "processedAt": "2026-11-28T14:59:16.267Z"
+  "processedAt": "2026-11-29T14:59:36.733Z"
 }

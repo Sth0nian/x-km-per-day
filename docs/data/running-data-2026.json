@@ -1,13 +1,79 @@
 {
-  "lastUpdated": "2026-12-05T15:10:34.575Z",
-  "totalActivities": 89,
+  "lastUpdated": "2026-12-06T15:10:58.351Z",
+  "totalActivities": 91,
   "yearToDate": 2026,
   "dataRange": {
     "startDate": "2026-01-01",
-    "endDate": "2026-12-05",
-    "totalDays": 338
+    "endDate": "2026-12-06",
+    "totalDays": 339
   },
   "activities": [
+    {
+      "id": 21240940552,
+      "date": "2026-12-05",
+      "distance": 772,
+      "distanceMiles": "0.48",
+      "distanceKm": "0.77",
+      "movingTime": 233,
+      "elapsedTime": 233,
+      "totalElevationGain": 0,
+      "averageSpeed": 3.313,
+      "maxSpeed": 3.6,
+      "averagePaceMinMile": "8:05",
+      "averagePaceMinKm": "5:01",
+      "averageHeartrate": 148.8,
+      "maxHeartrate": 153,
+      "sufferScore": 6,
+      "kudosCount": 0,
+      "startLatLng": [],
+      "endLatLng": [],
+      "city": null,
+      "state": null,
+      "country": null,
+      "gear": null,
+      "pacePerMile": 485.4166666666667,
+      "elevationPerMile": 0,
+      "speedMph": 7.416309012875536,
+      "weekday": "Saturday",
+      "month": "December",
+      "year": 2026,
+      "quarterYear": 4,
+      "isWeekend": true,
+      "season": "Winter"
+    },
+    {
+      "id": 21241185998,
+      "date": "2026-12-05",
+      "distance": 5006,
+      "distanceMiles": "3.11",
+      "distanceKm": "5.01",
+      "movingTime": 1459,
+      "elapsedTime": 1459,
+      "totalElevationGain": 0,
+      "averageSpeed": 3.431,
+      "maxSpeed": 4.4,
+      "averagePaceMinMile": "7:49",
+      "averagePaceMinKm": "4:51",
+      "averageHeartrate": 159.7,
+      "maxHeartrate": 176,
+      "sufferScore": 67,
+      "kudosCount": 2,
+      "startLatLng": [],
+      "endLatLng": [],
+      "city": null,
+      "state": null,
+      "country": null,
+      "gear": null,
+      "pacePerMile": 469.13183279742765,
+      "elevationPerMile": 0,
+      "speedMph": 7.6737491432488,
+      "weekday": "Saturday",
+      "month": "December",
+      "year": 2026,
+      "quarterYear": 4,
+      "isWeekend": true,
+      "season": "Winter"
+    },
     {
       "id": 21228391780,
       "date": "2026-12-04",
@@ -3343,47 +3409,47 @@
     }
   ],
   "summary": {
-    "totalDistance": "584.09",
-    "totalTimeHours": "58.8",
+    "totalDistance": "589.87",
+    "totalTimeHours": "59.3",
     "totalElevationGain": "1965",
-    "averageDistance": "6.56",
-    "averagePace": "6:02",
+    "averageDistance": "6.48",
+    "averagePace": "6:01",
     "dateRange": {
       "start": "2026-01-05",
-      "end": "2026-12-04"
+      "end": "2026-12-05"
     },
     "activitiesPerWeek": "1.9",
     "yearToDateStats": {
-      "totalDays": 338,
-      "activeDays": 89,
-      "averageDistancePerRun": "6.56",
-      "totalRuns": 89,
+      "totalDays": 339,
+      "activeDays": 90,
+      "averageDistancePerRun": "6.48",
+      "totalRuns": 91,
       "longestRun": "20.02"
     }
   },
   "analytics": {
     "totalStats": {
-      "totalRuns": 89,
-      "totalDistance": "362.96",
-      "totalTimeHours": "58.8",
+      "totalRuns": 91,
+      "totalDistance": "366.55",
+      "totalTimeHours": "59.3",
       "totalElevationFeet": "6448",
-      "averageDistance": "4.08",
-      "averageTimeMinutes": "40",
+      "averageDistance": "4.03",
+      "averageTimeMinutes": "39",
       "longestRun": "12.44",
       "shortestRun": "0.06"
     },
     "trends": {
       "distanceTrend": "declining",
-      "paceTrend": "declining",
-      "recentAvgDistance": "2.78",
-      "recentAvgPace": "8:42",
+      "paceTrend": "improving",
+      "recentAvgDistance": "2.25",
+      "recentAvgPace": "8:35",
       "consistency": "High"
     },
     "performance": {
       "bestPace": "7:19",
       "worstPace": "13:14",
       "paceVariability": "97 sec",
-      "distanceVariability": "2.14 mi",
+      "distanceVariability": "2.16 mi",
       "personalRecords": {
         "longestRun": {
           "distance": "12.44",
@@ -3400,13 +3466,13 @@
       "favoriteDay": "Tuesday",
       "favoriteTime": "Privacy Protected",
       "weekendVsWeekday": {
-        "weekend": 14,
+        "weekend": 16,
         "weekday": 75
       },
       "seasonalBreakdown": {
         "Winter": {
-          "count": 24,
-          "avgDistance": "5.37"
+          "count": 26,
+          "avgDistance": "5.09"
         },
         "Fall": {
           "count": 27,
@@ -3425,9 +3491,9 @@
     "summaries": {
       "monthly": {
         "2026-December": {
-          "runs": 1,
-          "distance": "3.10",
-          "time": "0.4"
+          "runs": 3,
+          "distance": "6.69",
+          "time": "0.9"
         },
         "2026-November": {
           "runs": 15,
@@ -3483,9 +3549,9 @@
       "weekly": [
         {
           "week": "2026-11-29",
-          "runs": 1,
-          "distance": "3.10",
-          "time": "0.4"
+          "runs": 3,
+          "distance": "6.69",
+          "time": "0.9"
         },
         {
           "week": "2026-11-22",
@@ -3556,5 +3622,5 @@
       ]
     }
   },
-  "processedAt": "2026-12-05T15:10:34.658Z"
+  "processedAt": "2026-12-06T15:10:58.499Z"
 }

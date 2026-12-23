@@ -1,13 +1,46 @@
 {
-  "lastUpdated": "2026-12-22T13:26:41.872Z",
-  "totalActivities": 91,
+  "lastUpdated": "2026-12-23T13:02:36.704Z",
+  "totalActivities": 92,
   "yearToDate": 2026,
   "dataRange": {
     "startDate": "2026-01-01",
-    "endDate": "2026-12-22",
-    "totalDays": 355
+    "endDate": "2026-12-23",
+    "totalDays": 356
   },
   "activities": [
+    {
+      "id": 21439929583,
+      "date": "2026-12-23",
+      "distance": 5359.3,
+      "distanceMiles": "3.33",
+      "distanceKm": "5.36",
+      "movingTime": 1690,
+      "elapsedTime": 1690,
+      "totalElevationGain": 0,
+      "averageSpeed": 3.171,
+      "maxSpeed": 3.98,
+      "averagePaceMinMile": "8:27",
+      "averagePaceMinKm": "5:15",
+      "averageHeartrate": 149.5,
+      "maxHeartrate": 171,
+      "sufferScore": 54,
+      "kudosCount": 0,
+      "startLatLng": [],
+      "endLatLng": [],
+      "city": null,
+      "state": null,
+      "country": null,
+      "gear": null,
+      "pacePerMile": 507.5075075075075,
+      "elevationPerMile": 0,
+      "speedMph": 7.093491124260355,
+      "weekday": "Wednesday",
+      "month": "December",
+      "year": 2026,
+      "quarterYear": 4,
+      "isWeekend": false,
+      "season": "Winter"
+    },
     {
       "id": 21240940552,
       "date": "2026-12-05",
@@ -3409,31 +3442,31 @@
     }
   ],
   "summary": {
-    "totalDistance": "589.87",
-    "totalTimeHours": "59.3",
+    "totalDistance": "595.23",
+    "totalTimeHours": "59.8",
     "totalElevationGain": "1965",
-    "averageDistance": "6.48",
+    "averageDistance": "6.47",
     "averagePace": "6:01",
     "dateRange": {
       "start": "2026-01-05",
-      "end": "2026-12-05"
+      "end": "2026-12-23"
     },
-    "activitiesPerWeek": "1.9",
+    "activitiesPerWeek": "1.8",
     "yearToDateStats": {
-      "totalDays": 355,
-      "activeDays": 90,
-      "averageDistancePerRun": "6.48",
-      "totalRuns": 91,
+      "totalDays": 356,
+      "activeDays": 91,
+      "averageDistancePerRun": "6.47",
+      "totalRuns": 92,
       "longestRun": "20.02"
     }
   },
   "analytics": {
     "totalStats": {
-      "totalRuns": 91,
-      "totalDistance": "366.55",
-      "totalTimeHours": "59.3",
+      "totalRuns": 92,
+      "totalDistance": "369.88",
+      "totalTimeHours": "59.8",
       "totalElevationFeet": "6448",
-      "averageDistance": "4.03",
+      "averageDistance": "4.02",
       "averageTimeMinutes": "39",
       "longestRun": "12.44",
       "shortestRun": "0.06"
@@ -3441,15 +3474,15 @@
     "trends": {
       "distanceTrend": "declining",
       "paceTrend": "improving",
-      "recentAvgDistance": "2.25",
-      "recentAvgPace": "8:35",
+      "recentAvgDistance": "2.63",
+      "recentAvgPace": "8:01",
       "consistency": "High"
     },
     "performance": {
       "bestPace": "7:19",
       "worstPace": "13:14",
       "paceVariability": "97 sec",
-      "distanceVariability": "2.16 mi",
+      "distanceVariability": "2.14 mi",
       "personalRecords": {
         "longestRun": {
           "distance": "12.44",
@@ -3467,12 +3500,12 @@
       "favoriteTime": "Privacy Protected",
       "weekendVsWeekday": {
         "weekend": 16,
-        "weekday": 75
+        "weekday": 76
       },
       "seasonalBreakdown": {
         "Winter": {
-          "count": 26,
-          "avgDistance": "5.09"
+          "count": 27,
+          "avgDistance": "5.03"
         },
         "Fall": {
           "count": 27,
@@ -3491,9 +3524,9 @@
     "summaries": {
       "monthly": {
         "2026-December": {
-          "runs": 3,
-          "distance": "6.69",
-          "time": "0.9"
+          "runs": 4,
+          "distance": "10.02",
+          "time": "1.3"
         },
         "2026-November": {
           "runs": 15,
@@ -3547,6 +3580,12 @@
         }
       },
       "weekly": [
+        {
+          "week": "2026-12-20",
+          "runs": 1,
+          "distance": "3.33",
+          "time": "0.5"
+        },
         {
           "week": "2026-11-29",
           "runs": 3,
@@ -3612,15 +3651,9 @@
           "runs": 3,
           "distance": "12.52",
           "time": "2.1"
-        },
-        {
-          "week": "2026-08-23",
-          "runs": 2,
-          "distance": "7.28",
-          "time": "1.3"
         }
       ]
     }
   },
-  "processedAt": "2026-12-22T13:26:41.956Z"
+  "processedAt": "2026-12-23T13:02:36.762Z"
 }

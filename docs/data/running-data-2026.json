@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-24T13:11:40.105Z",
+  "lastUpdated": "2026-12-25T13:00:04.488Z",
   "totalActivities": 92,
   "yearToDate": 2026,
   "dataRange": {
     "startDate": "2026-01-01",
-    "endDate": "2026-12-24",
-    "totalDays": 357
+    "endDate": "2026-12-25",
+    "totalDays": 358
   },
   "activities": [
     {
@@ -3453,7 +3453,7 @@
     },
     "activitiesPerWeek": "1.8",
     "yearToDateStats": {
-      "totalDays": 357,
+      "totalDays": 358,
       "activeDays": 91,
       "averageDistancePerRun": "6.47",
       "totalRuns": 92,
@@ -3655,5 +3655,5 @@
       ]
     }
   },
-  "processedAt": "2026-12-24T13:11:40.188Z"
+  "processedAt": "2026-12-25T13:00:04.542Z"
 }

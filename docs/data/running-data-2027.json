@@ -1,12 +1,126 @@
 {
-  "lastUpdated": "2027-01-01T14:27:59.785Z",
-  "totalActivities": 0,
+  "lastUpdated": "2027-01-02T12:58:20.573Z",
+  "totalActivities": 1,
   "yearToDate": 2027,
   "dataRange": {
     "startDate": "2027-01-01",
-    "endDate": "2027-01-01",
-    "totalDays": 0
+    "endDate": "2027-01-02",
+    "totalDays": 1
   },
-  "activities": [],
-  "summary": {}
+  "activities": [
+    {
+      "id": 21548949027,
+      "date": "2027-01-01",
+      "distance": 5010,
+      "distanceMiles": "3.11",
+      "distanceKm": "5.01",
+      "movingTime": 1662,
+      "elapsedTime": 1662,
+      "totalElevationGain": 0,
+      "averageSpeed": 3.014,
+      "maxSpeed": 3.8,
+      "averagePaceMinMile": "8:53",
+      "averagePaceMinKm": "5:31",
+      "averageHeartrate": 152.2,
+      "maxHeartrate": 171,
+      "sufferScore": 59,
+      "kudosCount": 0,
+      "startLatLng": [],
+      "endLatLng": [],
+      "city": null,
+      "state": null,
+      "country": null,
+      "gear": null,
+      "pacePerMile": 534.4051446945338,
+      "elevationPerMile": 0,
+      "speedMph": 6.736462093862816,
+      "weekday": "Friday",
+      "month": "January",
+      "year": 2027,
+      "quarterYear": 1,
+      "isWeekend": false,
+      "season": "Winter"
+    }
+  ],
+  "summary": {
+    "totalDistance": "5.01",
+    "totalTimeHours": "0.5",
+    "totalElevationGain": "0",
+    "averageDistance": "5.01",
+    "averagePace": "5:31",
+    "dateRange": {
+      "start": "2027-01-01",
+      "end": "2027-01-01"
+    },
+    "activitiesPerWeek": "1.0",
+    "yearToDateStats": {
+      "totalDays": 1,
+      "activeDays": 1,
+      "averageDistancePerRun": "5.01",
+      "totalRuns": 1,
+      "longestRun": "5.01"
+    }
+  },
+  "analytics": {
+    "totalStats": {
+      "totalRuns": 1,
+      "totalDistance": "3.11",
+      "totalTimeHours": "0.5",
+      "totalElevationFeet": "0",
+      "averageDistance": "3.11",
+      "averageTimeMinutes": "28",
+      "longestRun": "3.11",
+      "shortestRun": "3.11"
+    },
+    "trends": {},
+    "performance": {
+      "bestPace": "8:53",
+      "worstPace": "8:53",
+      "paceVariability": "0 sec",
+      "distanceVariability": "0.00 mi",
+      "personalRecords": {
+        "longestRun": {
+          "distance": "3.11",
+          "date": "2027-01-01"
+        },
+        "fastestPace": {
+          "pace": "8:53",
+          "distance": "3.11",
+          "date": "2027-01-01"
+        }
+      }
+    },
+    "temporal": {
+      "favoriteDay": "Friday",
+      "favoriteTime": "Privacy Protected",
+      "weekendVsWeekday": {
+        "weekend": 0,
+        "weekday": 1
+      },
+      "seasonalBreakdown": {
+        "Winter": {
+          "count": 1,
+          "avgDistance": "3.11"
+        }
+      }
+    },
+    "summaries": {
+      "monthly": {
+        "2027-January": {
+          "runs": 1,
+          "distance": "3.11",
+          "time": "0.5"
+        }
+      },
+      "weekly": [
+        {
+          "week": "2026-12-27",
+          "runs": 1,
+          "distance": "3.11",
+          "time": "0.5"
+        }
+      ]
+    }
+  },
+  "processedAt": "2027-01-02T12:58:20.626Z"
 }
